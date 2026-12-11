@@ -38,7 +38,11 @@ export async function POST(request: NextRequest) {
 
         formData.append("data", blob, fileName);
 
-        const n8nWebhookUrl = "https://elvenz123.app.n8n.cloud/webhook/d5293071-22ac-4b17-981e-d9fbe99b807d"
+        const n8nWebhookUrl = process.env.N8N_WEBHOOK_URL
+
+        if (!n8nWebhookUrl) {
+            throw new Error("N8N_WEBHOOK_URL não foi configurada");
+}
 
         const n8nResponse = await fetch(n8nWebhookUrl, {
             method: "POST",
