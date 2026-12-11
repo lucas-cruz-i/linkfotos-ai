@@ -3,21 +3,21 @@ export function Hero() {
   return (
     <section className="w-full space-y-8">
 
-      {/* Título */}
+      
       <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-black leading-tight tracking-tight">
         Fotos profissionais
         <br />
         para o LinkedIn
       </h1>
 
-      {/* Descrição */}
+     
       <p className="text-base md:text-lg text-gray-500 font-semibold max-w-xl leading-relaxed">
         Transforme qualquer foto sua em um retrato profissional
         de alta qualidade usando inteligência artificial.
         Perfeito para seu perfil do LinkedIn.
       </p>
 
-      {/* Exemplos */}
+      
       <div className="flex items-end gap-3 sm:gap-4 pt-4">
 
         <img

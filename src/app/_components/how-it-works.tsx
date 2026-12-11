@@ -64,7 +64,7 @@ export function HowItWorks() {
                   {step.number}
                 </span>
 
-                {/* Ícone */}
+                
                 <div className="w-14 h-14 flex items-center justify-center rounded-xl bg-blue-50 text-blue-600 mb-7 group-hover:bg-blue-600 group-hover:text-white transition-colors duration-300">
                   <Icon size={28} strokeWidth={1.8} />
                 </div>

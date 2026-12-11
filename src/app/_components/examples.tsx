@@ -37,7 +37,7 @@ export function Examples() {
     >
       <div className="max-w-7xl mx-auto">
 
-        {/* Cabeçalho da seção */}
+        
         <div className="text-center max-w-2xl mx-auto mb-14">
           <span className="inline-block text-sm font-semibold text-blue-600 bg-blue-50 px-4 py-2 rounded-full mb-4">
             Inspiração para seu perfil
@@ -53,14 +53,14 @@ export function Examples() {
           </p>
         </div>
 
-        {/* Cards de exemplos */}
+        
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {examples.map((example) => (
             <div
               key={example.title}
               className="group bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
             >
-              {/* Imagem */}
+              
               <div className="relative h-80 overflow-hidden bg-gray-200">
                 <img
                   src={example.image}
@@ -73,7 +73,7 @@ export function Examples() {
                 </span>
               </div>
 
-              {/* Informações */}
+              
               <div className="p-6">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">
                   {example.title}
@@ -87,7 +87,7 @@ export function Examples() {
           ))}
         </div>
 
-        {/* Texto final */}
+        
         <p className="text-center text-sm text-gray-500 mt-12">
           Encontre o estilo que combina com você e destaque seu perfil no LinkedIn.
         </p>
